@@ -1,0 +1,14 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://daupawar:IKQ4knBDLOAAepUN@cluster0.jvmiowx.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+      database: questiondb
+      auto-index-creation: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+  error:
+    whitelabel:
+      enabled=false:
