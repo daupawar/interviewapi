@@ -1,7 +1,7 @@
 spring:
   data:
     mongodb:
-      uri: mongodb+srv://daupawar:IKQ4knBDLOAAepUN@cluster0.jvmiowx.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+      uri:
       database: questiondb
       auto-index-creation: true
 
